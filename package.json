@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@expo/metro-runtime": "~6.1.2",
-    "@legendapp/motion": "^2.4.0",
+    "@legendapp/motion": "2.5.2",
     "@react-navigation/bottom-tabs": "^7.4.7",
     "@react-navigation/devtools": "^7.0.38",
     "@react-navigation/elements": "^2.6.4",

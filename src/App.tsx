@@ -6,7 +6,7 @@ import * as SplashScreen from 'expo-splash-screen';
 import * as React from 'react';
 import { useColorScheme } from 'react-native';
 import { Navigation } from './navigation';
-import { useLogger } from '@react-navigation/devtools';
+// import { useLogger } from '@react-navigation/devtools';
 
 Asset.loadAsync([
   ...NavigationAssets,
@@ -21,15 +21,15 @@ const prefix = createURL('/');
 export function App() {
   const colorScheme = useColorScheme();
 
-  const navigationRef = useNavigationContainerRef();
+  // const navigationRef = useNavigationContainerRef();
 
-  useLogger(navigationRef);
+  // useLogger(navigationRef);
 
   const theme = colorScheme === 'dark' ? DarkTheme : DefaultTheme
 
   return (
     <Navigation
-      ref={navigationRef}
+      // ref={navigationRef}
       theme={theme}
       linking={{
         enabled: 'auto',
